@@ -50,7 +50,7 @@ jobs:
       matrix:
         os: [macos-15, macos-15-intel]
     steps:
-      - uses: Homebrew/actions/setup-homebrew@4790763c0a3ba4036f72634dc079c4a7dfcd4878 # 2026.10.19.1
+      - uses: Homebrew/actions/setup-homebrew@9938643fc0d849caeb9950072e7d54294e160eb2 # 2026.12.14.1
       - name: Validate the cask
         run: bash scripts/ci-validate.sh tap
 
